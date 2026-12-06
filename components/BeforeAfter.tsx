@@ -24,22 +24,22 @@ function ProjectComparison({ pair }: { pair: BeforeAfterPair }) {
       <p className="mt-1 leading-relaxed text-neutral-600">{pair.text}</p>
       <div className="mt-4 grid grid-cols-2 gap-3">
         {columns.map(({ label, images, offset }) => (
-          <div key={label} className="min-w-0 space-y-2">
-            <h4 className="text-sm font-semibold text-forest">{label}</h4>
+          <div key={label} className="grid min-w-0 auto-rows-min grid-cols-2 gap-2">
+            <h4 className="col-span-2 text-sm font-semibold text-forest">{label}</h4>
             {images.map((photo, index) => (
               <button
                 key={photo.src.src}
                 type="button"
                 onClick={() => setOpenIndex(offset + index)}
                 aria-label={`View ${label.toLowerCase()} photo: ${photo.alt}`}
-                className="group relative block aspect-4/5 w-full cursor-zoom-in overflow-hidden rounded-2xl bg-gold-light focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-gold"
+                className={`group relative block w-full cursor-zoom-in overflow-hidden rounded-xl bg-gold-light focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-gold sm:rounded-2xl ${index === 0 ? "col-span-2 aspect-4/5" : "aspect-square"}`}
               >
                 <Image
                   src={photo.src}
                   alt={photo.alt}
                   fill
                   placeholder={photo.src.blurDataURL ? "blur" : "empty"}
-                  sizes="(min-width: 1024px) 25vw, 50vw"
+                  sizes={index === 0 ? "(min-width: 1024px) 25vw, 50vw" : "(min-width: 1024px) 12vw, 25vw"}
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </button>

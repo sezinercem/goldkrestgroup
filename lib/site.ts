@@ -39,6 +39,9 @@ import maintenanceStripedLawnSleeperBed from "@/public/images/garden-maintenance
 import maintenanceStripedLawnTimberFence from "@/public/images/garden-maintenance/striped-lawn-timber-fence.webp";
 import maintenanceStripedRoadsideVerge from "@/public/images/garden-maintenance/striped-roadside-verge.webp";
 import landscapingArtificialLawn from "@/public/images/landscaping/artificial-lawn-garden-room.jpg";
+import landscapingFinishedLawnHouse from "@/public/images/landscaping/completed-lawn-house-view.webp";
+import landscapingFinishedLawnWall from "@/public/images/landscaping/completed-lawn-retaining-wall-view.webp";
+import landscapingFinishedPatioLawn from "@/public/images/landscaping/completed-patio-and-lawn.webp";
 import landscapingCurvedRaisedBed from "@/public/images/landscaping/curved-raised-bed-gravel.webp";
 import landscapingDeckingAndCurvedGardenPath from "@/public/images/landscaping/decking-and-curved-garden-path.webp";
 import landscapingFrontPath from "@/public/images/landscaping/front-path-gravel-garden.jpg";
@@ -46,7 +49,6 @@ import landscapingLawnAndYoungTree from "@/public/images/landscaping/lawn-and-yo
 import landscapingLawnFacingHouse from "@/public/images/landscaping/lawn-facing-white-house.webp";
 import landscapingNewTurfHouseSide from "@/public/images/landscaping/new-turf-house-side.webp";
 import landscapingNewTurfPatioView from "@/public/images/landscaping/new-turf-patio-view.webp";
-import landscapingPatioAfter from "@/public/images/landscaping/patio-after.jpg";
 import landscapingPatioBefore from "@/public/images/landscaping/patio-before.jpg";
 import landscapingTimberFenceBorder from "@/public/images/landscaping/timber-fence-gravel-border.webp";
 import landscapingTimberFenceCorner from "@/public/images/landscaping/timber-fence-gravel-corner.webp";
@@ -156,8 +158,8 @@ export const services: Service[] = [
     eyebrow: "Gardens & Outdoor Spaces",
     summary: "New borders and planting, turfing, patios, paths and fencing to transform your outdoor space.",
     heroImage: {
-      src: landscapingPatioAfter,
-      alt: "Finished paved patio beside a red-brick house",
+      src: landscapingFinishedPatioLawn,
+      alt: "Finished paved patio and new lawn beside a red-brick house",
       position: "center 67%",
     },
     intro: [
@@ -184,10 +186,14 @@ export const services: Service[] = [
     ],
     beforeAfter: [
       {
-        title: "New patio beside a red-brick house",
-        text: "The excavated area before paving and the finished patio beside the same house.",
+        title: "New patio and lawn beside a red-brick house",
+        text: "The garden before paving and the completed patio and lawn beside the same house.",
         before: { src: landscapingPatioBefore, alt: "Excavated ground beside the house and heat pump before the patio was paved" },
-        after: { src: landscapingPatioAfter, alt: "Finished stone-effect patio beside the same house and heat pump" },
+        after: { src: landscapingFinishedPatioLawn, alt: "Finished stone-effect patio and lawn beside the same house and heat pump" },
+        additionalAfter: [
+          { src: landscapingFinishedLawnHouse, alt: "Completed lawn facing the patio doors and timber-edged bed" },
+          { src: landscapingFinishedLawnWall, alt: "Completed lawn viewed towards the brick retaining wall and fence" },
+        ],
       },
     ],
     gallery: [
