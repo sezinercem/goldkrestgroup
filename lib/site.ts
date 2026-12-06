@@ -11,13 +11,18 @@ import brickYellowGardenWall from "@/public/images/brickwork/yellow-brick-garden
 import brickStoneBallPier from "@/public/images/brickwork/yellow-brick-pier-stone-ball.webp";
 import gardenBorderCurvedLawn from "@/public/images/garden-maintenance/border-curved-lawn.jpg";
 import gardenBorderPhotinia from "@/public/images/garden-maintenance/border-cypress-photinia.jpg";
+import maintenanceFrontLawnHedgeBorder from "@/public/images/garden-maintenance/front-lawn-hedge-border.webp";
+import maintenanceFrontLawnOrnamentalGrasses from "@/public/images/garden-maintenance/front-lawn-ornamental-grasses.webp";
+import maintenanceFrontLawnPavedWalk from "@/public/images/garden-maintenance/front-lawn-paved-walk.webp";
 import maintenanceDrivewayLawns from "@/public/images/garden-maintenance/gravel-driveway-striped-lawns.jpg";
 import maintenanceHedgeBoxTrim from "@/public/images/garden-maintenance/laurel-hedge-box-trim.jpg";
 import maintenanceHedgeDriveway from "@/public/images/garden-maintenance/laurel-hedge-driveway.jpg";
 import maintenanceHedgeTrimmed from "@/public/images/garden-maintenance/laurel-hedge-trimmed.jpg";
 import maintenanceHedgeWideAngle from "@/public/images/garden-maintenance/laurel-hedge-wide-angle.webp";
 import maintenanceLaurelsShaped from "@/public/images/garden-maintenance/laurels-sleeper-bed-shaped.jpg";
+import maintenanceLawnByBlockPaving from "@/public/images/garden-maintenance/lawn-by-block-paving.webp";
 import maintenanceLawnTennisCourt from "@/public/images/garden-maintenance/lawn-tennis-court.jpg";
+import maintenanceMownLawnCypressBorder from "@/public/images/garden-maintenance/mown-lawn-cypress-border.webp";
 import gardenPlanterWalls from "@/public/images/garden-maintenance/planted-bed-brick-walls.jpg";
 import gardenCurvedPlanter from "@/public/images/garden-maintenance/planted-bed-corner.jpg";
 import gardenBorderPatio from "@/public/images/garden-maintenance/planted-border-patio.jpg";
@@ -28,10 +33,13 @@ import maintenanceStripedLawnBack from "@/public/images/garden-maintenance/strip
 import maintenanceStripedLawnFront from "@/public/images/garden-maintenance/striped-lawn-front.jpg";
 import maintenanceStripedLawnHouseSide from "@/public/images/garden-maintenance/striped-lawn-house-side.jpg";
 import maintenanceStripedLawnSleeperBed from "@/public/images/garden-maintenance/striped-lawn-sleeper-bed.jpg";
+import maintenanceStripedLawnTimberFence from "@/public/images/garden-maintenance/striped-lawn-timber-fence.webp";
 import maintenanceStripedRoadsideVerge from "@/public/images/garden-maintenance/striped-roadside-verge.webp";
 import landscapingArtificialLawn from "@/public/images/landscaping/artificial-lawn-garden-room.jpg";
 import landscapingCurvedRaisedBed from "@/public/images/landscaping/curved-raised-bed-gravel.webp";
+import landscapingDeckingAndCurvedGardenPath from "@/public/images/landscaping/decking-and-curved-garden-path.webp";
 import landscapingFrontPath from "@/public/images/landscaping/front-path-gravel-garden.jpg";
+import landscapingLawnAndYoungTree from "@/public/images/landscaping/lawn-and-young-tree.webp";
 import landscapingNewTurfHouseSide from "@/public/images/landscaping/new-turf-house-side.webp";
 import landscapingNewTurfPatioView from "@/public/images/landscaping/new-turf-patio-view.webp";
 import landscapingPatioAfter from "@/public/images/landscaping/patio-after.jpg";
@@ -177,6 +185,8 @@ export const services: Service[] = [
       },
     ],
     gallery: [
+      { src: landscapingDeckingAndCurvedGardenPath, alt: "Decking overlooking a curved path through a landscaped lawn" },
+      { src: landscapingLawnAndYoungTree, alt: "Young tree in the lawn next to the curved garden path" },
       { src: landscapingCourtyardWide, alt: "Wide view of the completed lawn between two red-brick buildings" },
       { src: landscapingCourtyardPavingView, alt: "New turf viewed from the courtyard paving towards the rear fence" },
       { src: landscapingCourtyardOutbuilding, alt: "New turf beside the brick outbuilding and timber fence" },
@@ -242,6 +252,12 @@ export const services: Service[] = [
       },
     ],
     gallery: [
+      { src: maintenanceStripedLawnTimberFence, alt: "Freshly striped lawn beside a timber rail fence" },
+      { src: maintenanceFrontLawnPavedWalk, alt: "Neatly kept front lawn beside a paved walk and roadside planting" },
+      { src: maintenanceMownLawnCypressBorder, alt: "Mown lawn beside a cypress border and patio" },
+      { src: maintenanceLawnByBlockPaving, alt: "Trimmed lawn edge between block paving and a planted timber boundary" },
+      { src: maintenanceFrontLawnHedgeBorder, alt: "Front lawn and clipped hedge beside a paved entrance" },
+      { src: maintenanceFrontLawnOrnamentalGrasses, alt: "Front lawn between a paved path and ornamental planting" },
       { src: gardenBorderPatio, alt: "Planted border with cypress trees beside a striped lawn and patio" },
       { src: maintenanceDrivewayLawns, alt: "Freshly striped lawns either side of a gravel driveway" },
       { src: maintenanceStripedLawnFront, alt: "Freshly striped front lawn on a new-build development" },
