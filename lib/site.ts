@@ -14,6 +14,8 @@ import gardenBorderPhotinia from "@/public/images/garden-maintenance/border-cypr
 import maintenanceFrontLawnHedgeBorder from "@/public/images/garden-maintenance/front-lawn-hedge-border.webp";
 import maintenanceFrontLawnOrnamentalGrasses from "@/public/images/garden-maintenance/front-lawn-ornamental-grasses.webp";
 import maintenanceFrontLawnPavedWalk from "@/public/images/garden-maintenance/front-lawn-paved-walk.webp";
+import maintenanceClearanceAfter from "@/public/images/garden-maintenance/garden-clearance-after.webp";
+import maintenanceClearanceBefore from "@/public/images/garden-maintenance/garden-clearance-before.webp";
 import maintenanceDrivewayLawns from "@/public/images/garden-maintenance/gravel-driveway-striped-lawns.jpg";
 import maintenanceHedgeBoxTrim from "@/public/images/garden-maintenance/laurel-hedge-box-trim.jpg";
 import maintenanceHedgeDriveway from "@/public/images/garden-maintenance/laurel-hedge-driveway.jpg";
@@ -23,6 +25,7 @@ import maintenanceLaurelsShaped from "@/public/images/garden-maintenance/laurels
 import maintenanceLawnByBlockPaving from "@/public/images/garden-maintenance/lawn-by-block-paving.webp";
 import maintenanceLawnTennisCourt from "@/public/images/garden-maintenance/lawn-tennis-court.jpg";
 import maintenanceMownLawnCypressBorder from "@/public/images/garden-maintenance/mown-lawn-cypress-border.webp";
+import maintenanceMownLawnPostAndRail from "@/public/images/garden-maintenance/mown-lawn-post-and-rail.webp";
 import gardenPlanterWalls from "@/public/images/garden-maintenance/planted-bed-brick-walls.jpg";
 import gardenCurvedPlanter from "@/public/images/garden-maintenance/planted-bed-corner.jpg";
 import gardenBorderPatio from "@/public/images/garden-maintenance/planted-border-patio.jpg";
@@ -40,10 +43,13 @@ import landscapingCurvedRaisedBed from "@/public/images/landscaping/curved-raise
 import landscapingDeckingAndCurvedGardenPath from "@/public/images/landscaping/decking-and-curved-garden-path.webp";
 import landscapingFrontPath from "@/public/images/landscaping/front-path-gravel-garden.jpg";
 import landscapingLawnAndYoungTree from "@/public/images/landscaping/lawn-and-young-tree.webp";
+import landscapingLawnFacingHouse from "@/public/images/landscaping/lawn-facing-white-house.webp";
 import landscapingNewTurfHouseSide from "@/public/images/landscaping/new-turf-house-side.webp";
 import landscapingNewTurfPatioView from "@/public/images/landscaping/new-turf-patio-view.webp";
 import landscapingPatioAfter from "@/public/images/landscaping/patio-after.jpg";
 import landscapingPatioBefore from "@/public/images/landscaping/patio-before.jpg";
+import landscapingTimberFenceBorder from "@/public/images/landscaping/timber-fence-gravel-border.webp";
+import landscapingTimberFenceCorner from "@/public/images/landscaping/timber-fence-gravel-corner.webp";
 import landscapingCourtyardFenceLine from "@/public/images/landscaping/turfed-courtyard-fence-line.webp";
 import landscapingCourtyardOutbuilding from "@/public/images/landscaping/turfed-courtyard-outbuilding.webp";
 import landscapingCourtyardPavingView from "@/public/images/landscaping/turfed-courtyard-paving-view.webp";
@@ -187,6 +193,9 @@ export const services: Service[] = [
     gallery: [
       { src: landscapingDeckingAndCurvedGardenPath, alt: "Decking overlooking a curved path through a landscaped lawn" },
       { src: landscapingLawnAndYoungTree, alt: "Young tree in the lawn next to the curved garden path" },
+      { src: landscapingLawnFacingHouse, alt: "View across the lawn towards the white house at the curved-path garden" },
+      { src: landscapingTimberFenceBorder, alt: "Completed timber fence along a gravel border" },
+      { src: landscapingTimberFenceCorner, alt: "Timber fencing around a gravelled garden corner" },
       { src: landscapingCourtyardWide, alt: "Wide view of the completed lawn between two red-brick buildings" },
       { src: landscapingCourtyardPavingView, alt: "New turf viewed from the courtyard paving towards the rear fence" },
       { src: landscapingCourtyardOutbuilding, alt: "New turf beside the brick outbuilding and timber fence" },
@@ -233,6 +242,12 @@ export const services: Service[] = [
     ],
     beforeAfter: [
       {
+        title: "Garden clearance around a mature tree",
+        text: "The overgrown border was cleared and the path opened up around the existing tree.",
+        before: { src: maintenanceClearanceBefore, alt: "Overgrown border crowding the path beneath a mature tree" },
+        after: { src: maintenanceClearanceAfter, alt: "Cleared bed and path around the same mature tree" },
+      },
+      {
         title: "Raised sleeper bed tidy-up",
         text: "Overgrown laurels cut back and shaped into standards, with the bed weeded and cleared.",
         before: { src: maintenanceRaisedBedBefore, alt: "Overgrown laurels spilling out of a raised sleeper bed" },
@@ -252,6 +267,7 @@ export const services: Service[] = [
       },
     ],
     gallery: [
+      { src: maintenanceMownLawnPostAndRail, alt: "Mown lawn with curved stripes along a post-and-rail fence" },
       { src: maintenanceStripedLawnTimberFence, alt: "Freshly striped lawn beside a timber rail fence" },
       { src: maintenanceFrontLawnPavedWalk, alt: "Neatly kept front lawn beside a paved walk and roadside planting" },
       { src: maintenanceMownLawnCypressBorder, alt: "Mown lawn beside a cypress border and patio" },
