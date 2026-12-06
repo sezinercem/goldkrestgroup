@@ -25,11 +25,15 @@ import maintenanceRaisedBedBefore from "@/public/images/garden-maintenance/raise
 import maintenanceRaisedBed from "@/public/images/garden-maintenance/raised-sleeper-bed.jpg";
 import maintenanceStripedLawnBack from "@/public/images/garden-maintenance/striped-lawn-back-garden.jpg";
 import maintenanceStripedLawnFront from "@/public/images/garden-maintenance/striped-lawn-front.jpg";
+import maintenanceStripedRoadsideVerge from "@/public/images/garden-maintenance/striped-roadside-verge.webp";
 import maintenanceStripedLawnHouseSide from "@/public/images/garden-maintenance/striped-lawn-house-side.jpg";
 import maintenanceStripedLawnSleeperBed from "@/public/images/garden-maintenance/striped-lawn-sleeper-bed.jpg";
 import landscapingArtificialLawn from "@/public/images/landscaping/artificial-lawn-garden-room.jpg";
 import landscapingFrontPath from "@/public/images/landscaping/front-path-gravel-garden.jpg";
 import landscapingPatioAfter from "@/public/images/landscaping/patio-after.jpg";
+import landscapingCurvedRaisedBed from "@/public/images/landscaping/curved-raised-bed-gravel.webp";
+import landscapingNewTurfHouseSide from "@/public/images/landscaping/new-turf-house-side.webp";
+import landscapingNewTurfPatioView from "@/public/images/landscaping/new-turf-patio-view.webp";
 import landscapingPatioBefore from "@/public/images/landscaping/patio-before.jpg";
 
 export const site = {
@@ -166,6 +170,9 @@ export const services: Service[] = [
       },
     ],
     gallery: [
+      { src: landscapingNewTurfPatioView, alt: "Newly turfed back garden seen from the paved patio" },
+      { src: landscapingNewTurfHouseSide, alt: "The same newly laid lawn seen along the side of the house" },
+      { src: landscapingCurvedRaisedBed, alt: "Curved raised planting bed with a brick edge beside a finished gravel path" },
       { src: landscapingArtificialLawn, alt: "Striped artificial lawn with decking and a garden room" },
       { src: landscapingFrontPath, alt: "Front path and gravel garden with picket fencing" },
     ],
@@ -221,15 +228,16 @@ export const services: Service[] = [
       { src: gardenBorderPatio, alt: "Planted border with cypress trees beside a striped lawn and patio" },
       { src: maintenanceDrivewayLawns, alt: "Freshly striped lawns either side of a gravel driveway" },
       { src: maintenanceStripedLawnFront, alt: "Freshly striped front lawn on a new-build development" },
+      { src: maintenanceStripedRoadsideVerge, alt: "Freshly striped grass verge between a footpath and a driveway" },
       { src: maintenanceStripedLawnHouseSide, alt: "Striped lawn alongside a house and timber border" },
       { src: maintenanceStripedLawnBack, alt: "Striped back garden lawn" },
       { src: maintenanceStripedLawnSleeperBed, alt: "Striped lawn alongside a raised timber border" },
       { src: maintenanceLawnTennisCourt, alt: "Neatly kept lawn and planted bed beside a tennis court" },
       { src: maintenanceHedgeBoxTrim, alt: "Laurel hedge trimmed into a clean, box shape" },
       { src: maintenanceHedgeWideAngle, alt: "Wide view of a neatly trimmed laurel hedge with exposed stems beside a gravel driveway and raised timber bed" },
-      { src: maintenanceLaurelsShaped, alt: "Laurels in a raised sleeper bed, trimmed into neat shapes" },
       { src: gardenPlanterWalls, alt: "Brick planter walls with railings around a newly planted bed" },
       { src: gardenCurvedPlanter, alt: "Curved brick planter wall around a corner bed" },
+      { src: maintenanceLaurelsShaped, alt: "Laurels in a raised sleeper bed, trimmed into neat shapes" },
       { src: gardenBorderPhotinia, alt: "New border planting with standard photinia trees and cypresses" },
       { src: gardenBorderCurvedLawn, alt: "Established border planting along a curved lawn and brick piers" },
     ],
