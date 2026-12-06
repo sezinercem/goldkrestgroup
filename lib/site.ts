@@ -23,18 +23,23 @@ import gardenCurvedPlanter from "@/public/images/garden-maintenance/planted-bed-
 import gardenBorderPatio from "@/public/images/garden-maintenance/planted-border-patio.jpg";
 import maintenanceRaisedBedBefore from "@/public/images/garden-maintenance/raised-bed-before.jpg";
 import maintenanceRaisedBed from "@/public/images/garden-maintenance/raised-sleeper-bed.jpg";
+import maintenanceGardenSidePatio from "@/public/images/garden-maintenance/striped-garden-side-patio.webp";
 import maintenanceStripedLawnBack from "@/public/images/garden-maintenance/striped-lawn-back-garden.jpg";
 import maintenanceStripedLawnFront from "@/public/images/garden-maintenance/striped-lawn-front.jpg";
-import maintenanceStripedRoadsideVerge from "@/public/images/garden-maintenance/striped-roadside-verge.webp";
 import maintenanceStripedLawnHouseSide from "@/public/images/garden-maintenance/striped-lawn-house-side.jpg";
 import maintenanceStripedLawnSleeperBed from "@/public/images/garden-maintenance/striped-lawn-sleeper-bed.jpg";
+import maintenanceStripedRoadsideVerge from "@/public/images/garden-maintenance/striped-roadside-verge.webp";
 import landscapingArtificialLawn from "@/public/images/landscaping/artificial-lawn-garden-room.jpg";
-import landscapingFrontPath from "@/public/images/landscaping/front-path-gravel-garden.jpg";
-import landscapingPatioAfter from "@/public/images/landscaping/patio-after.jpg";
 import landscapingCurvedRaisedBed from "@/public/images/landscaping/curved-raised-bed-gravel.webp";
+import landscapingFrontPath from "@/public/images/landscaping/front-path-gravel-garden.jpg";
 import landscapingNewTurfHouseSide from "@/public/images/landscaping/new-turf-house-side.webp";
 import landscapingNewTurfPatioView from "@/public/images/landscaping/new-turf-patio-view.webp";
+import landscapingPatioAfter from "@/public/images/landscaping/patio-after.jpg";
 import landscapingPatioBefore from "@/public/images/landscaping/patio-before.jpg";
+import landscapingCourtyardFenceLine from "@/public/images/landscaping/turfed-courtyard-fence-line.webp";
+import landscapingCourtyardOutbuilding from "@/public/images/landscaping/turfed-courtyard-outbuilding.webp";
+import landscapingCourtyardPavingView from "@/public/images/landscaping/turfed-courtyard-paving-view.webp";
+import landscapingCourtyardWide from "@/public/images/landscaping/turfed-courtyard-wide.webp";
 
 export const site = {
   name: "Goldkrest Group",
@@ -67,6 +72,8 @@ export type BeforeAfterPair = {
   text: string;
   before: GalleryImage;
   after: GalleryImage;
+  additionalBefore?: GalleryImage[];
+  additionalAfter?: GalleryImage[];
 };
 
 export type Service = {
@@ -170,6 +177,10 @@ export const services: Service[] = [
       },
     ],
     gallery: [
+      { src: landscapingCourtyardWide, alt: "Wide view of the completed lawn between two red-brick buildings" },
+      { src: landscapingCourtyardPavingView, alt: "New turf viewed from the courtyard paving towards the rear fence" },
+      { src: landscapingCourtyardOutbuilding, alt: "New turf beside the brick outbuilding and timber fence" },
+      { src: landscapingCourtyardFenceLine, alt: "The newly turfed courtyard viewed along the fence line" },
       { src: landscapingNewTurfPatioView, alt: "Newly turfed back garden seen from the paved patio" },
       { src: landscapingNewTurfHouseSide, alt: "The same newly laid lawn seen along the side of the house" },
       { src: landscapingCurvedRaisedBed, alt: "Curved raised planting bed with a brick edge beside a finished gravel path" },
@@ -216,28 +227,33 @@ export const services: Service[] = [
         text: "Overgrown laurels cut back and shaped into standards, with the bed weeded and cleared.",
         before: { src: maintenanceRaisedBedBefore, alt: "Overgrown laurels spilling out of a raised sleeper bed" },
         after: { src: maintenanceRaisedBed, alt: "Raised sleeper bed tidied, with laurels shaped into standards" },
+        additionalAfter: [
+          { src: maintenanceLaurelsShaped, alt: "The tidied sleeper bed and shaped laurels from the other end of the driveway" },
+        ],
       },
       {
         title: "Laurel hedge cut back",
         text: "A dense, overgrown laurel hedge trimmed back into a neat, flat-topped shape.",
         before: { src: maintenanceHedgeDriveway, alt: "Dense, overgrown laurel hedge beside a gravel driveway" },
         after: { src: maintenanceHedgeTrimmed, alt: "The same laurel hedge cut back to a neat, flat-topped shape" },
+        additionalAfter: [
+          { src: maintenanceHedgeWideAngle, alt: "Side view of the trimmed laurel hedge beside the gravel driveway" },
+        ],
       },
     ],
     gallery: [
       { src: gardenBorderPatio, alt: "Planted border with cypress trees beside a striped lawn and patio" },
       { src: maintenanceDrivewayLawns, alt: "Freshly striped lawns either side of a gravel driveway" },
       { src: maintenanceStripedLawnFront, alt: "Freshly striped front lawn on a new-build development" },
+      { src: maintenanceGardenSidePatio, alt: "Mown back garden lawn beside a patio and planted borders" },
       { src: maintenanceStripedRoadsideVerge, alt: "Freshly striped grass verge between a footpath and a driveway" },
       { src: maintenanceStripedLawnHouseSide, alt: "Striped lawn alongside a house and timber border" },
       { src: maintenanceStripedLawnBack, alt: "Striped back garden lawn" },
       { src: maintenanceStripedLawnSleeperBed, alt: "Striped lawn alongside a raised timber border" },
       { src: maintenanceLawnTennisCourt, alt: "Neatly kept lawn and planted bed beside a tennis court" },
       { src: maintenanceHedgeBoxTrim, alt: "Laurel hedge trimmed into a clean, box shape" },
-      { src: maintenanceHedgeWideAngle, alt: "Wide view of a neatly trimmed laurel hedge with exposed stems beside a gravel driveway and raised timber bed" },
       { src: gardenPlanterWalls, alt: "Brick planter walls with railings around a newly planted bed" },
       { src: gardenCurvedPlanter, alt: "Curved brick planter wall around a corner bed" },
-      { src: maintenanceLaurelsShaped, alt: "Laurels in a raised sleeper bed, trimmed into neat shapes" },
       { src: gardenBorderPhotinia, alt: "New border planting with standard photinia trees and cypresses" },
       { src: gardenBorderCurvedLawn, alt: "Established border planting along a curved lawn and brick piers" },
     ],
