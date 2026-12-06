@@ -49,6 +49,8 @@ import landscapingLawnAndYoungTree from "@/public/images/landscaping/lawn-and-yo
 import landscapingLawnFacingHouse from "@/public/images/landscaping/lawn-facing-white-house.webp";
 import landscapingNewTurfHouseSide from "@/public/images/landscaping/new-turf-house-side.webp";
 import landscapingNewTurfPatioView from "@/public/images/landscaping/new-turf-patio-view.webp";
+import landscapingGardenDigOut from "@/public/images/landscaping/new-build-dig-out.jpg";
+import landscapingGardenExcavation from "@/public/images/landscaping/new-build-excavation.jpg";
 import landscapingPatioBefore from "@/public/images/landscaping/patio-before.jpg";
 import landscapingTimberFenceBorder from "@/public/images/landscaping/timber-fence-gravel-border.webp";
 import landscapingTimberFenceCorner from "@/public/images/landscaping/timber-fence-gravel-corner.webp";
@@ -189,6 +191,10 @@ export const services: Service[] = [
         title: "New patio and lawn beside a red-brick house",
         text: "The garden before paving and the completed patio and lawn beside the same house.",
         before: { src: landscapingPatioBefore, alt: "Excavated ground beside the house and heat pump before the patio was paved" },
+        additionalBefore: [
+          { src: landscapingGardenDigOut, alt: "Excavated garden looking towards the red-brick house and heat pump before paving and turfing" },
+          { src: landscapingGardenExcavation, alt: "The same garden before paving and turfing, viewed from beside the garage" },
+        ],
         after: { src: landscapingFinishedPatioLawn, alt: "Finished stone-effect patio and lawn beside the same house and heat pump" },
         additionalAfter: [
           { src: landscapingFinishedLawnHouse, alt: "Completed lawn facing the patio doors and timber-edged bed" },
