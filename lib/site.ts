@@ -3,9 +3,11 @@ import brickFrontBoundary from "@/public/images/brickwork/front-boundary-wall-br
 import brickFrontGardenPiers from "@/public/images/brickwork/front-garden-wall-and-piers.webp";
 import brickHeritageFacade from "@/public/images/brickwork/heritage-brick-facade.webp";
 import brickPeriodBoundary from "@/public/images/brickwork/period-boundary-wall-and-railings.webp";
+import brickRedBoundaryStoneCaps from "@/public/images/brickwork/red-brick-boundary-stone-caps.webp";
 import brickRetainingCopingDetail from "@/public/images/brickwork/retaining-wall-coping-detail.webp";
 import brickRetainingEntrance from "@/public/images/brickwork/retaining-wall-garden-entrance.webp";
 import brickRetainingFinished from "@/public/images/brickwork/retaining-wall-white-building-finished.webp";
+import brickRetainingPatioEnd from "@/public/images/brickwork/retaining-wall-patio-end.webp";
 import brickYellowBoundaryWall from "@/public/images/brickwork/yellow-brick-boundary-wall.webp";
 import brickYellowGardenWall from "@/public/images/brickwork/yellow-brick-garden-wall.webp";
 import brickStoneBallPier from "@/public/images/brickwork/yellow-brick-pier-stone-ball.webp";
@@ -144,12 +146,14 @@ export const services: Service[] = [
     gallery: [
       { src: brickPeriodBoundary, alt: "Yellow-brick boundary wall and piers with iron railings outside a period red-brick house" },
       { src: brickFrontGardenPiers, alt: "New brick walls and square piers enclosing the front garden of a white house" },
+      { src: brickRedBoundaryStoneCaps, alt: "Red-brick front boundary wall with pale stone coping and capped piers" },
       { src: brickFrontBoundary, alt: "Front boundary wall with upright brick coping and capped piers outside a white house" },
       { src: brickStoneBallPier, alt: "Yellow-brick entrance pier topped with a stone cap and ball finial beside front steps" },
       { src: brickYellowBoundaryWall, alt: "Yellow-brick boundary wall with dark coping stones outside a period property" },
       { src: brickYellowGardenWall, alt: "Yellow-brick garden wall with upright brick coping beside a garage" },
       { src: brickRetainingCopingDetail, alt: "Close-up of red-brick retaining wall coping beside timber screening and decking" },
       { src: brickRetainingEntrance, alt: "Finished red-brick retaining wall beside a mulched hedge bed, viewed from the garden entrance" },
+      { src: brickRetainingPatioEnd, alt: "Finished red-brick retaining wall and coping seen from the paved end beside the white garden building" },
       { src: brickRetainingFinished, alt: "Finished brick retaining wall and coping beside a white garden building and narrow decked walkway" },
     ],
   },
